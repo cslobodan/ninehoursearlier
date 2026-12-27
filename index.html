@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nine Hours Earlier | USERS, a survival series</title>
+<meta name="description" content="Six strangers clicked YES. Now they must rebuild the modern world. Watch USERS, an AI-made survival series on YouTube.">
+<link rel="canonical" href="https://ninehoursearlier.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nine Hours Earlier">
+<meta property="og:title" content="Could you rebuild the modern world?">
+<meta property="og:description" content="Six strangers clicked YES. Watch USERS, an AI-made survival series on YouTube.">
+<meta property="og:url" content="https://ninehoursearlier.com/">
+<meta property="og:image" content="https://ninehoursearlier.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070c12">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="inter-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter9;src:url(inter-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Inter9;src:url(inter-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--ink:#070c12;--paper:#f4f1ea;--mist:#b9c4cd;--ember:#f0a835;--yes:#1e6ef5;--pad:clamp(20px,4.5vw,72px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ink);color:var(--paper);font:500 18px/1.5 Inter9,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ember);outline-offset:4px;border-radius:6px}
+.stage{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.stage picture,.stage img{position:absolute;inset:0;width:100%;height:100%}
+.stage img{object-fit:cover;object-position:50% 0;animation:settle 9s cubic-bezier(.2,.7,.2,1) both;transform-origin:50% 30%}
+.stage picture{z-index:-2}
+.stage::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,rgba(7,12,18,.62) 0,rgba(7,12,18,0) 17%,rgba(7,12,18,0) 34%,rgba(7,12,18,.82) 68%,var(--ink) 100%)}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px var(--pad)}
+.name{font-weight:700;letter-spacing:.09em;font-size:17px;white-space:nowrap}
+.name::after,h1::after{content:"";display:inline-block;width:.09em;height:.86em;margin-left:.14em;background:var(--ember);vertical-align:-.07em;animation:blink 1.1s steps(1) infinite}
+.name::after{width:2px;animation:none}
+@keyframes blink{50%{opacity:0}}
+nav{display:flex;gap:26px;font-size:16px}
+nav a{padding:10px 0;border-bottom:2px solid transparent;transition:border-color .2s}
+nav a:hover{border-color:var(--ember)}
+main{margin-top:auto;padding:0 var(--pad) clamp(34px,6vh,64px)}
+h1{font-weight:700;font-size:clamp(40px,5.1vw,92px);line-height:1;letter-spacing:-.03em;text-wrap:balance}
+.lead{margin-top:20px;max-width:46em;color:#dbe1e6;font-size:clamp(17px,1.5vw,21px)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px}
+.btn{font:700 20px/1 Inter9,system-ui,sans-serif;min-width:150px;padding:20px 32px;border:0;border-radius:999px;text-align:center;cursor:pointer;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}
+.yes{background:var(--yes);color:#fff}.yes:hover{background:#3b82ff}
+.no{background:#d5d9e0;color:#333a46}.no:hover{background:#fff}
+.meta{margin-top:26px;color:var(--mist);font-size:16px}
+#ah{outline:0}
+[hidden]{display:none!important}
+@media (max-width:700px) and (orientation:portrait){
+ header{padding:18px 20px}.name{font-size:15px;letter-spacing:.06em}nav{gap:18px;font-size:15px}
+ h1{font-size:clamp(36px,10.6vw,58px)}.btn{flex:1}
+ .stage::after{background:linear-gradient(to bottom,rgba(7,12,18,.6) 0,rgba(7,12,18,0) 16%,rgba(7,12,18,0) 38%,rgba(7,12,18,.88) 64%,var(--ink) 100%)}
+}
+@media (prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stage">
+ <picture>
+  <source media="(max-width:700px) and (orientation:portrait)" srcset="hero-mobile.jpg">
+  <img src="hero.jpg" alt="Three strangers in city clothes standing in a misty forest" fetchpriority="high">
+ </picture>
+ <header>
+  <a class="name" href="/">NINE HOURS EARLIER</a>
+  <nav aria-label="Social">
+   <a href="https://www.youtube.com/@ninehoursearlier">YouTube</a>
+   <a href="https://www.instagram.com/ninehoursearlier/">Instagram</a>
+  </nav>
+ </header>
+ <main>
+  <div id="ask">
+   <h1>Could you rebuild the modern world?</h1>
+   <p class="lead">Six strangers clicked YES. The next morning they woke up in a forest with nothing.</p>
+   <div class="row">
+    <a class="btn yes" href="https://youtu.be/rf6Ya4g0VjI">YES</a>
+    <button class="btn no" id="no" type="button">NO</button>
+   </div>
+  </div>
+  <div id="answer" hidden>
+   <h1 tabindex="-1" id="ah">Good answer. They said yes.</h1>
+   <p class="lead">Now they have no tools, no electricity and no way back. See how long they last.</p>
+   <div class="row"><a class="btn yes" href="https://youtu.be/rf6Ya4g0VjI">Watch Episode 1</a></div>
+  </div>
+  <p class="meta">USERS, an AI-made survival series. On YouTube.</p>
+ </main>
+</div>
+<script>
+document.getElementById('no').addEventListener('click',function(){
+ document.getElementById('ask').hidden=true;
+ document.getElementById('answer').hidden=false;
+ document.getElementById('ah').focus({preventScroll:true});
+});
+</script>
+</body>
+</html>
